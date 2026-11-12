@@ -24,8 +24,7 @@ swiftc -O -target "$(uname -m)-apple-macos26.0" -module-name "$NAME" \
     InputMethod/*.swift \
     -o "$APP/Contents/MacOS/$NAME"
 cp InputMethod/Info.plist "$APP/Contents/Info.plist"
-sips -s format tiff -z 32 32 App/Assets.xcassets/AppIcon.appiconset/Icon-32.png \
-    --out "$APP/Contents/Resources/MenuIcon.tiff" >/dev/null
+swift Scripts/make-input-method-icon "$APP/Contents/Resources/MenuIcon.tiff"
 codesign --force --sign "$IDENTITY" "$APP"
 
 DEST="$HOME/Library/Input Methods/$NAME.app"

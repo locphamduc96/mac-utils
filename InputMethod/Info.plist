@@ -38,5 +38,7 @@
 	</array>
 	<key>tsInputMethodIconFileKey</key>
 	<string>MenuIcon.tiff</string>
+	<key>TISIconIsTemplate</key>
+	<true/>
 </dict>
 </plist>
