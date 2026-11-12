@@ -13,9 +13,8 @@ if ! security find-certificate -c "$IDENTITY" >/dev/null 2>&1; then
 fi
 
 DERIVED_DATA="build/DerivedData"
-# Hardened runtime's library validation needs an Apple Team ID on the app and on Sparkle.framework;
-# ad-hoc and self-signed identities have none, so dyld refuses to load Sparkle at launch.
-xcodebuild -project LinearMouse.xcodeproj -scheme LinearMouse -configuration Release \
+# Hardened runtime is off: the app is signed with a local identity and never notarised.
+xcodebuild -project MacUtils.xcodeproj -scheme MacUtils -configuration Release \
     -derivedDataPath "$DERIVED_DATA" \
     CODE_SIGN_IDENTITY="$IDENTITY" CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= OTHER_CODE_SIGN_FLAGS=--timestamp=none \
     ENABLE_HARDENED_RUNTIME=NO \
@@ -29,8 +28,8 @@ if pgrep -x MacUtils >/dev/null; then
     sleep 1
 fi
 
-# Show the whole UI in Vietnamese (LinearMouse ships a complete vi translation).
-defaults write com.rhodo.MacUtils AppleLanguages -array vi
+# First install shows the UI in Vietnamese; later the language is chosen in Settings → General.
+defaults read com.rhodo.MacUtils AppleLanguages >/dev/null 2>&1 || defaults write com.rhodo.MacUtils AppleLanguages -array vi
 
 ditto "$APP" /Applications/MacUtils.app.new
 rm -rf /Applications/MacUtils.app
@@ -39,7 +38,7 @@ mv /Applications/MacUtils.app.new /Applications/MacUtils.app
 codesign -dv /Applications/MacUtils.app 2>&1 | grep -E "Authority|Signature=|Identifier="
 echo "Installed /Applications/MacUtils.app"
 
-# A missing or rejected framework kills the app in dyld before any of our code runs.
+# A rejected signature kills the app in dyld before any of our code runs.
 open /Applications/MacUtils.app
 sleep 3
 if ! pgrep -x MacUtils >/dev/null; then

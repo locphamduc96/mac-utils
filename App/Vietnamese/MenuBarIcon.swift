@@ -9,14 +9,14 @@ enum MenuBarIcon {
         let text = NSAttributedString(
             string: letter,
             attributes: [
-                .font: NSFont.systemFont(ofSize: 15, weight: .bold),
+                .font: NSFont.systemFont(ofSize: 18, weight: .bold),
                 .strokeColor: NSColor.black,
                 // A positive stroke width draws the outline without filling the glyph.
-                .strokeWidth: 4.5
+                .strokeWidth: 4.2
             ]
         )
         let textSize = text.size()
-        let size = NSSize(width: ceil(textSize.width) + 2, height: 18)
+        let size = NSSize(width: ceil(textSize.width) + 2, height: 22)
         let image = NSImage(size: size, flipped: false) { rect in
             text.draw(at: NSPoint(x: (rect.width - textSize.width) / 2, y: (rect.height - textSize.height) / 2))
             return true

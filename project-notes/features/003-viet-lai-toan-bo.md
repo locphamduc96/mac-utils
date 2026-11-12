@@ -81,8 +81,8 @@ màn hình kế / trước, trả kích thước cũ. Mỗi mục có phím tắ
 
 | Task | Nội dung | Kiểm tra | Ngày công | Status |
 | --- | --- | --- | --- | --- |
-| task-003a | Khung mới: Xcode project + `MacUtilsKit`, Core (cài đặt, quyền, login item), chuyển Typing / Window / bộ gõ / input source sang; app chạy được với bộ gõ + cửa sổ | `swift test` + `xcodebuild test` qua; bộ gõ và phím cửa sổ chạy như bản cũ | 1,5 | In Progress — khung, package, bộ gõ + cửa sổ đã chuyển; chưa chạy thử thật |
-| task-003b | Design: view SwiftUI mọi trang với dữ liệu giả, ảnh sáng / tối, Việt / Anh, trang Vercel để duyệt | owner duyệt trên trang Vercel | 1 | In Review — chờ owner duyệt https://macutils-ui-review.vercel.app |
+| task-003a | Khung mới: Xcode project + `MacUtilsKit`, Core (cài đặt, quyền, login item), chuyển Typing / Window / bộ gõ / input source sang; app chạy được với bộ gõ + cửa sổ | `swift test` + `xcodebuild test` qua; bộ gõ và phím cửa sổ chạy như bản cũ | 1,5 | In Progress — bản 0.2 đã cài vào `/Applications` (2026-11-12), chờ owner thử bộ gõ + phím cửa sổ |
+| task-003b | Design: view SwiftUI mọi trang với dữ liệu giả, ảnh sáng / tối, Việt / Anh, trang Vercel để duyệt | owner duyệt trên trang Vercel | 1 | Done — owner 2026-11-12: "có vẻ ok rồi" |
 | task-003c | Chuột: thiết bị HID, tốc độ / gia tốc con trỏ | unit test + đo con trỏ trên VXE và BT Keyboard | 1,5 | Not Started |
 | task-003d | Cuộn: đảo chiều, tốc độ, gia tốc, cuộn mượt | unit test engine + cuộn thật chuột / trackpad | 2 | Not Started |
 | task-003e | Nút 4 / 5 Back / Forward; bộ bố cục cửa sổ đầy đủ, bật / tắt từng mục, đổi phím, trả kích thước cũ | unit test bố cục + bộ ghi phím; thử thật | 2 | Not Started |
@@ -129,6 +129,16 @@ Owner duyệt plan bằng câu trả lời trên (2026-11-12).
 - Design: `DesignRenderer` (chỉ bản Debug, `-renderDesign <dir>`) chụp cửa sổ thật qua window server với dữ liệu mẫu.
   Ảnh: `project-notes/06-reports/assets/2026-11-12-ui-moi/` (44 ảnh, không commit). Trang duyệt SvelteKit:
   `project-notes/06-reports/ui-review/`, deploy Vercel (build trên máy rồi `vercel deploy --prebuilt --prod`).
+- Cài thay app đang dùng (owner 2026-11-12: "giờ ta chạy thay thế các app hiện tại có được không nhỉ?"): tắt
+  GoTiengViet + Rectangle, cài 0.2 bằng `Scripts/install-macutils` (script đã chuyển sang `MacUtils.xcodeproj` và
+  `Packages/MacUtilsKit`). Bản 0.1 cất trong scratchpad của chat. LinearMouse + Scroll Reverser vẫn chạy tới khi xong
+  003c–003e. Ký bằng "MacUtils Local Signing" nên quyền Trợ năng được giữ; event tap của MacUtils đã lên
+  (`CGGetEventTapList`: keyDown + flagsChanged, enabled).
+- Icon thanh menu to hơn: chữ V / E viền 15pt → 18pt, ảnh cao 22pt (ảnh so cỡ:
+  `project-notes/06-reports/assets/2026-11-12-icon-menu-bar/`).
+- macOS 26+ không cho app tự bật input source bên thứ ba (`TISEnableInputSource` trả `noErr` nhưng không bật), nên
+  máy chưa thêm "MacUtils Tiếng Việt" trong Cài đặt hệ thống thì app lùi về Bắt phím. Owner thêm tay nếu muốn dùng cách
+  Input source.
 
 ## So khớp với Mkey (task-003i)
 
