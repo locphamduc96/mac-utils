@@ -461,6 +461,16 @@
         }
       }
     },
+    "In Keyboard settings, open Input Sources → Edit…, press +, choose Vietnamese → MacUtils Tiếng Việt and press Add. MacUtils switches to it by itself.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trong Cài đặt Bàn phím, mở Nguồn nhập → Sửa…, bấm +, chọn Tiếng Việt → MacUtils Tiếng Việt rồi bấm Thêm. MacUtils sẽ tự chuyển sang."
+          }
+        }
+      }
+    },
     "Input style": {
       "localizations": {
         "vi": {
@@ -751,6 +761,16 @@
         }
       }
     },
+    "Not added in Input Sources": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa thêm vào Nguồn nhập"
+          }
+        }
+      }
+    },
     "Not installed": {
       "localizations": {
         "vi": {
@@ -767,6 +787,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chỉ chuột này: trackpad vẫn cuộn tự nhiên."
+          }
+        }
+      }
+    },
+    "Open Keyboard Settings": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở Cài đặt Bàn phím"
           }
         }
       }
@@ -1637,6 +1667,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mặc định của macOS"
+          }
+        }
+      }
+    },
+    "macOS has not added the MacUtils Vietnamese input source yet, so MacUtils catches keys for now.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS chưa thêm input source MacUtils Tiếng Việt, nên tạm thời MacUtils bắt phím."
           }
         }
       }

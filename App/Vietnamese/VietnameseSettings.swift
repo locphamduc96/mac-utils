@@ -14,6 +14,9 @@ final class VietnameseSettings {
         }
     }
 
+    /// The input source method was chosen but macOS has not added the input source; typing falls back to key capture.
+    var inputSourceMissing = false
+
     @ObservationIgnored private let defaults: UserDefaults
 
     init(defaults: UserDefaults) {

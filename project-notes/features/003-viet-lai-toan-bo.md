@@ -137,8 +137,12 @@ Owner duyệt plan bằng câu trả lời trên (2026-11-12).
 - Icon thanh menu to hơn: chữ V / E viền 15pt → 18pt, ảnh cao 22pt (ảnh so cỡ:
   `project-notes/06-reports/assets/2026-11-12-icon-menu-bar/`).
 - macOS 26+ không cho app tự bật input source bên thứ ba (`TISEnableInputSource` trả `noErr` nhưng không bật), nên
-  máy chưa thêm "MacUtils Tiếng Việt" trong Cài đặt hệ thống thì app lùi về Bắt phím. Owner thêm tay nếu muốn dùng cách
-  Input source.
+  máy chưa thêm "MacUtils Tiếng Việt" trong Cài đặt hệ thống thì app lùi về Bắt phím. Trước đây app lùi lặng lẽ (owner
+  2026-11-12: "tại sao tôi không bật input source mac os được?"); giờ trang Tiếng Việt hiện cảnh báo + hướng dẫn + nút mở
+  Cài đặt Bàn phím, trang Chung báo "Chưa thêm vào Nguồn nhập", và khi owner thêm xong app tự chuyển sang Input source
+  (nghe `kTISNotifyEnabledKeyboardInputSourcesChanged`).
+- Lỗi gõ chữ có dấu trong Claude Code ở chế độ Bắt phím: Claude Code xử lý kém cặp backspace + ký tự thay thế mà mọi
+  bộ gõ kiểu này gửi (có nhiều issue về Unikey / OpenKey / EVKey); chế độ Input source không gửi backspace nên tránh được.
 
 ## So khớp với Mkey (task-003i)
 

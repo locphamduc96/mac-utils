@@ -21,6 +21,7 @@ final class VietnameseInput {
     private var observerTask: Task<Void, Never>?
     private var workspaceObserver: NSObjectProtocol?
     private var inputSourceObserver: NSObjectProtocol?
+    private var enabledSourcesObserver: NSObjectProtocol?
     private var toggleDetector = ModifierToggleDetector()
     private var frontmostBundleID: String?
     /// False while an input method is selected (the MacUtils input source, Japanese, Korean…): it handles keys itself.
@@ -41,6 +42,15 @@ final class VietnameseInput {
             return
         }
         apply(preferences)
+        enabledSourcesObserver = DistributedNotificationCenter.default().addObserver(
+            forName: NSNotification.Name(kTISNotifyEnabledKeyboardInputSourcesChanged as String),
+            object: nil,
+            queue: .main
+        ) { [weak self] _ in
+            MainActor.assumeIsolated {
+                self?.enabledInputSourcesChanged()
+            }
+        }
         observerTask = Task { [weak self, settings] in
             for await preferences in Observations({ settings.preferences }) {
                 self?.apply(preferences)
@@ -51,6 +61,10 @@ final class VietnameseInput {
     func stop() {
         observerTask?.cancel()
         observerTask = nil
+        if let enabledSourcesObserver {
+            DistributedNotificationCenter.default().removeObserver(enabledSourcesObserver)
+        }
+        enabledSourcesObserver = nil
         applied = nil
         removeTap()
     }
@@ -76,9 +90,12 @@ final class VietnameseInput {
     private func applyTypingMode(_ preferences: VietnamesePreferences) {
         switch preferences.typingMode {
         case .inputMethod where preferences.moduleEnabled:
-            // Without the input source nothing would type Vietnamese: fall back to catching keys.
-            if !VietnameseInputSource.selectInputMethod() {
+            // Without the input source nothing would type Vietnamese: fall back to catching keys and say why.
+            if VietnameseInputSource.selectInputMethod() {
+                settings.inputSourceMissing = false
+            } else {
                 Self.log.error("Cannot select the MacUtils input source")
+                settings.inputSourceMissing = true
                 settings.preferences.typingMode = .eventTap
             }
         default:
@@ -169,6 +186,14 @@ final class VietnameseInput {
         inputSourceObserver = nil
         toggleDetector.reset()
         engine.reset()
+    }
+
+    /// The user added the input source after MacUtils fell back to key capture: switch to it as first chosen.
+    private func enabledInputSourcesChanged() {
+        guard settings.inputSourceMissing, VietnameseInputSource.isEnabled else {
+            return
+        }
+        settings.preferences.typingMode = .inputMethod
     }
 
     private func updateInputSourceState() {

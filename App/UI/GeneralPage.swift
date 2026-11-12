@@ -55,8 +55,10 @@ struct GeneralPage: View {
                     RowLabel(title: "Accessibility", detail: "Needed to catch keys, move windows and change mouse events.")
                 }
                 LabeledContent {
-                    if VietnameseInputSource.isInstalled {
+                    if VietnameseInputSource.isEnabled {
                         StatusBadge(text: "Installed")
+                    } else if VietnameseInputSource.isInstalled {
+                        StatusBadge(text: "Not added in Input Sources", isOK: false)
                     } else {
                         StatusBadge(text: "Not installed", isOK: false)
                     }

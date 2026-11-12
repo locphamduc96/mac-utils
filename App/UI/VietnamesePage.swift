@@ -36,6 +36,10 @@ struct VietnamesePage: View {
                     }
                     .pickerStyle(.segmented)
 
+                    if settings.inputSourceMissing, settings.preferences.typingMode == .eventTap {
+                        InputSourceMissingRow()
+                    }
+
                     Picker(selection: preferences.inputMethod) {
                         ForEach(VietInputMethod.allCases, id: \.self) { method in
                             Text(method.title).tag(method)
@@ -92,6 +96,28 @@ struct VietnamesePage: View {
         case .eventTap:
             return "Like GoTiengViet: MacUtils rewrites each word with backspaces. Works with any keyboard layout selected."
         }
+    }
+}
+
+private struct InputSourceMissingRow: View {
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Label {
+                Text("macOS has not added the MacUtils Vietnamese input source yet, so MacUtils catches keys for now.")
+            } icon: {
+                Image(systemName: "exclamationmark.triangle.fill")
+            }
+            .foregroundStyle(.orange)
+            Text("In Keyboard settings, open Input Sources → Edit…, press +, choose Vietnamese → MacUtils Tiếng Việt and press Add. MacUtils switches to it by itself.")
+                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+            Button {
+                VietnameseInputSource.openKeyboardSettings()
+            } label: {
+                Text("Open Keyboard Settings")
+            }
+        }
+        .font(.callout)
     }
 }
 

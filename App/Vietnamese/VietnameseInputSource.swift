@@ -1,8 +1,8 @@
 // MIT License
 // Copyright (c) 2026 MacUtils
 
+import AppKit
 import Carbon
-import Foundation
 
 /// Selects the "MacUtils Tiếng Việt" input source (installed by Scripts/install-input-method) or a plain keyboard
 /// layout through Text Input Sources.
@@ -24,6 +24,20 @@ enum VietnameseInputSource {
             return false
         }
         return identifier(of: current) == sourceID
+    }
+
+    /// Added in System Settings → Keyboard → Input Sources. Since macOS 26 only the user can add a third-party input
+    /// source: `TISEnableInputSource` returns noErr and changes nothing.
+    static var isEnabled: Bool {
+        guard let source = find(), let pointer = TISGetInputSourceProperty(source, kTISPropertyInputSourceIsEnabled)
+        else {
+            return false
+        }
+        return CFBooleanGetValue(Unmanaged<CFBoolean>.fromOpaque(pointer).takeUnretainedValue())
+    }
+
+    static func openKeyboardSettings() {
+        NSWorkspace.shared.open(URL(string: "x-apple.systempreferences:com.apple.Keyboard-Settings.extension")!)
     }
 
     /// Enables and selects the MacUtils input source; false if it is not installed or macOS refuses.
