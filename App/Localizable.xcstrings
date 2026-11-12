@@ -1,0 +1,1666 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@    %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@    %2$@"
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@×": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@×"
+          }
+        }
+      }
+    },
+    "30 points on each side.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mỗi cạnh 30 điểm."
+          }
+        }
+      }
+    },
+    "90% of the screen, centered.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiếm 90% màn hình, đặt ở giữa."
+          }
+        }
+      }
+    },
+    "Abbreviations": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gõ tắt"
+          }
+        }
+      }
+    },
+    "About": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giới thiệu"
+          }
+        }
+      }
+    },
+    "Access granted": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã được cấp quyền"
+          }
+        }
+      }
+    },
+    "Accessibility": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trợ năng (Accessibility)"
+          }
+        }
+      }
+    },
+    "Accessibility granted": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã cấp quyền Trợ năng"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm"
+          }
+        }
+      }
+    },
+    "Add App…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm ứng dụng…"
+          }
+        }
+      }
+    },
+    "Allow MacUtils to control your Mac": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho phép MacUtils điều khiển máy"
+          }
+        }
+      }
+    },
+    "Almost Maximize": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gần toàn màn hình"
+          }
+        }
+      }
+    },
+    "Always English": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luôn tiếng Anh"
+          }
+        }
+      }
+    },
+    "Another app already uses this shortcut": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng khác đang dùng phím tắt này"
+          }
+        }
+      }
+    },
+    "Applies to mice only. Trackpads keep the behaviour set in System Settings.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ áp dụng cho chuột. Trackpad giữ nguyên cài đặt của macOS."
+          }
+        }
+      }
+    },
+    "Automatic": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tự động"
+          }
+        }
+      }
+    },
+    "Back and forward buttons": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nút quay lại / tới"
+          }
+        }
+      }
+    },
+    "Back to the size before MacUtils moved it.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trả cửa sổ về khung trước khi MacUtils di chuyển."
+          }
+        }
+      }
+    },
+    "Bottom Half": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nửa dưới"
+          }
+        }
+      }
+    },
+    "Bottom Left": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Góc dưới trái"
+          }
+        }
+      }
+    },
+    "Bottom Right": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Góc dưới phải"
+          }
+        }
+      }
+    },
+    "Buttons": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nút"
+          }
+        }
+      }
+    },
+    "Center": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữa màn hình"
+          }
+        }
+      }
+    },
+    "Center Half": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nửa giữa"
+          }
+        }
+      }
+    },
+    "Center Third": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1/3 giữa"
+          }
+        }
+      }
+    },
+    "Center Two Thirds": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2/3 giữa"
+          }
+        }
+      }
+    },
+    "Changes scrolling and side buttons of your mouse.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đổi cách cuộn và nút bên của chuột."
+          }
+        }
+      }
+    },
+    "Character set": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bảng mã"
+          }
+        }
+      }
+    },
+    "Classic: hòa, thủy": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểu cũ: hòa, thủy"
+          }
+        }
+      }
+    },
+    "Default settings": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt mặc định"
+          }
+        }
+      }
+    },
+    "Device": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thiết bị"
+          }
+        }
+      }
+    },
+    "Displays": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Màn hình"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xong"
+          }
+        }
+      }
+    },
+    "E": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E"
+          }
+        }
+      }
+    },
+    "Each app keeps the language you last used in it.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mỗi ứng dụng giữ Việt / Anh như lần cuối bạn dùng."
+          }
+        }
+      }
+    },
+    "Each wheel notch glides instead of jumping a line.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mỗi nấc bánh xe trượt mượt thay vì nhảy một dòng."
+          }
+        }
+      }
+    },
+    "Expands to": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thành"
+          }
+        }
+      }
+    },
+    "Fast": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhanh"
+          }
+        }
+      }
+    },
+    "First Third": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1/3 đầu"
+          }
+        }
+      }
+    },
+    "First Two Thirds": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2/3 đầu"
+          }
+        }
+      }
+    },
+    "General": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chung"
+          }
+        }
+      }
+    },
+    "Glide": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Độ trượt"
+          }
+        }
+      }
+    },
+    "Granted": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã cấp"
+          }
+        }
+      }
+    },
+    "Halves": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nửa màn hình"
+          }
+        }
+      }
+    },
+    "Input style": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểu gõ"
+          }
+        }
+      }
+    },
+    "Installed": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã cài"
+          }
+        }
+      }
+    },
+    "Keep English words": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ từ tiếng Anh"
+          }
+        }
+      }
+    },
+    "Key capture": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bắt phím"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ngôn ngữ"
+          }
+        }
+      }
+    },
+    "Larger": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To hơn"
+          }
+        }
+      }
+    },
+    "Last Third": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1/3 cuối"
+          }
+        }
+      }
+    },
+    "Last Two Thirds": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2/3 cuối"
+          }
+        }
+      }
+    },
+    "Left Half": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nửa trái"
+          }
+        }
+      }
+    },
+    "Like GoTiengViet: MacUtils rewrites each word with backspaces. Works with any keyboard layout selected.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giống GoTiengViet: MacUtils xoá và gõ lại từng từ. Dùng được với bất kỳ bàn phím nào đang chọn."
+          }
+        }
+      }
+    },
+    "Long": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dài"
+          }
+        }
+      }
+    },
+    "MIT License. Window layouts follow the behaviour of Rectangle; the typing engine and mouse handling are written for MacUtils.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giấy phép MIT. Bố cục cửa sổ làm theo cách của Rectangle; bộ gõ và phần chuột do MacUtils tự viết."
+          }
+        }
+      }
+    },
+    "MacUtils": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MacUtils"
+          }
+        }
+      }
+    },
+    "MacUtils Settings…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt MacUtils…"
+          }
+        }
+      }
+    },
+    "MacUtils Vietnamese input source": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input source MacUtils Tiếng Việt"
+          }
+        }
+      }
+    },
+    "MacUtils needs Accessibility access": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MacUtils cần quyền Trợ năng"
+          }
+        }
+      }
+    },
+    "Maximize": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toàn màn hình"
+          }
+        }
+      }
+    },
+    "Maximize Height": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cao hết cỡ"
+          }
+        }
+      }
+    },
+    "Method": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cách gõ"
+          }
+        }
+      }
+    },
+    "Modern: hoà, thuỷ": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểu mới: hoà, thuỷ"
+          }
+        }
+      }
+    },
+    "Mouse": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chuột"
+          }
+        }
+      }
+    },
+    "Mouse settings": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt chuột"
+          }
+        }
+      }
+    },
+    "Move and resize the front window from the keyboard.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di chuyển và đổi cỡ cửa sổ phía trước bằng bàn phím."
+          }
+        }
+      }
+    },
+    "Moves and resizes the front window.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di chuyển và đổi cỡ cửa sổ phía trước."
+          }
+        }
+      }
+    },
+    "Needed to catch keys, move windows and change mouse events.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cần để bắt phím, di chuyển cửa sổ và chỉnh sự kiện chuột."
+          }
+        }
+      }
+    },
+    "Next Display": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Màn hình kế"
+          }
+        }
+      }
+    },
+    "No app rules. Terminals already get slower typing automatically.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có luật nào. Terminal đã tự được gõ chậm lại."
+          }
+        }
+      }
+    },
+    "No mouse connected": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa cắm chuột"
+          }
+        }
+      }
+    },
+    "None": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có"
+          }
+        }
+      }
+    },
+    "Not installed": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa cài"
+          }
+        }
+      }
+    },
+    "Only this mouse: the trackpad keeps natural scrolling.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ chuột này: trackpad vẫn cuộn tự nhiên."
+          }
+        }
+      }
+    },
+    "Open System Settings": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở Cài đặt hệ thống"
+          }
+        }
+      }
+    },
+    "Open at login": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở khi đăng nhập"
+          }
+        }
+      }
+    },
+    "Other mice": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chuột khác"
+          }
+        }
+      }
+    },
+    "Overview": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tổng quan"
+          }
+        }
+      }
+    },
+    "Per-app rules": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theo ứng dụng"
+          }
+        }
+      }
+    },
+    "Permissions": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quyền"
+          }
+        }
+      }
+    },
+    "Pointer": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con trỏ"
+          }
+        }
+      }
+    },
+    "Press %@ to switch": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhấn %@ để chuyển"
+          }
+        }
+      }
+    },
+    "Press again to restore": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bấm lần nữa để trả lại"
+          }
+        }
+      }
+    },
+    "Previous Display": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Màn hình trước"
+          }
+        }
+      }
+    },
+    "Quarters": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Góc màn hình"
+          }
+        }
+      }
+    },
+    "Quick keys": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phím nhanh"
+          }
+        }
+      }
+    },
+    "Quit MacUtils": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thoát MacUtils"
+          }
+        }
+      }
+    },
+    "Reads keys to turn Telex / VNI into Vietnamese.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đọc phím để chuyển Telex / VNI thành tiếng Việt."
+          }
+        }
+      }
+    },
+    "Remember per app": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhớ theo ứng dụng"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xoá"
+          }
+        }
+      }
+    },
+    "Repeating a layout puts the window back where it was.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bấm lại cùng phím thì cửa sổ về chỗ cũ."
+          }
+        }
+      }
+    },
+    "Restart Now": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở lại ngay"
+          }
+        }
+      }
+    },
+    "Restore": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trả kích thước cũ"
+          }
+        }
+      }
+    },
+    "Reverse horizontal scrolling": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đảo chiều cuộn ngang"
+          }
+        }
+      }
+    },
+    "Reverse vertical scrolling": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đảo chiều cuộn dọc"
+          }
+        }
+      }
+    },
+    "Reversed scrolling": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đảo chiều cuộn"
+          }
+        }
+      }
+    },
+    "Reversed, smooth scrolling": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đảo chiều, cuộn mượt"
+          }
+        }
+      }
+    },
+    "Right Half": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nửa phải"
+          }
+        }
+      }
+    },
+    "Same shortcut as another layout": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trùng phím với bố cục khác"
+          }
+        }
+      }
+    },
+    "Scroll speed": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tốc độ cuộn"
+          }
+        }
+      }
+    },
+    "Scrolling": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuộn"
+          }
+        }
+      }
+    },
+    "Settings…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt…"
+          }
+        }
+      }
+    },
+    "Short": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ngắn"
+          }
+        }
+      }
+    },
+    "Short form": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viết tắt"
+          }
+        }
+      }
+    },
+    "Shows V or E in the menu bar. Turn off to use another Vietnamese input method.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiện V / E trên thanh menu. Tắt đi nếu dùng bộ gõ khác."
+          }
+        }
+      }
+    },
+    "Side buttons 4 and 5 go back and forward in browsers, Finder and Xcode.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nút bên 4 và 5 để quay lại / tới trong trình duyệt, Finder, Xcode."
+          }
+        }
+      }
+    },
+    "Simple Telex": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telex giản lược"
+          }
+        }
+      }
+    },
+    "Size and position": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kích thước và vị trí"
+          }
+        }
+      }
+    },
+    "Slow": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chậm"
+          }
+        }
+      }
+    },
+    "Slower": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rất chậm"
+          }
+        }
+      }
+    },
+    "Slowest": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cực chậm"
+          }
+        }
+      }
+    },
+    "Smaller": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhỏ hơn"
+          }
+        }
+      }
+    },
+    "Smooth scrolling": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuộn mượt"
+          }
+        }
+      }
+    },
+    "Smoothness": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Độ mượt"
+          }
+        }
+      }
+    },
+    "Source code": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã nguồn"
+          }
+        }
+      }
+    },
+    "Speed": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tốc độ"
+          }
+        }
+      }
+    },
+    "Speed applies to key capture only: slow down if an app swaps or drops letters.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tốc độ chỉ dùng cho cách Bắt phím: chọn chậm hơn nếu ứng dụng bị đảo hoặc mất chữ."
+          }
+        }
+      }
+    },
+    "Switch Vietnamese / English": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chuyển Việt / Anh"
+          }
+        }
+      }
+    },
+    "Switching": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chuyển đổi"
+          }
+        }
+      }
+    },
+    "System": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theo hệ thống"
+          }
+        }
+      }
+    },
+    "TCVN3 (ABC)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TCVN3 (ABC)"
+          }
+        }
+      }
+    },
+    "Takes effect after MacUtils restarts.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Có hiệu lực sau khi mở lại MacUtils."
+          }
+        }
+      }
+    },
+    "Telex": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telex"
+          }
+        }
+      }
+    },
+    "The pointer moves exactly as far as your hand, at any speed.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con trỏ đi đúng bằng quãng tay di chuyển, nhanh hay chậm cũng vậy."
+          }
+        }
+      }
+    },
+    "Thirds": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Một phần ba"
+          }
+        }
+      }
+    },
+    "Tone placement": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt dấu"
+          }
+        }
+      }
+    },
+    "Top Half": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nửa trên"
+          }
+        }
+      }
+    },
+    "Top Left": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Góc trên trái"
+          }
+        }
+      }
+    },
+    "Top Right": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Góc trên phải"
+          }
+        }
+      }
+    },
+    "Tracking speed": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tốc độ con trỏ"
+          }
+        }
+      }
+    },
+    "Turn off acceleration": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tắt gia tốc"
+          }
+        }
+      }
+    },
+    "Turn on MacUtils in Privacy & Security › Accessibility. This window updates by itself.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bật MacUtils trong Quyền riêng tư & Bảo mật › Trợ năng. Cửa sổ này tự cập nhật."
+          }
+        }
+      }
+    },
+    "Two thirds wide, full height, centered.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rộng 2/3, cao hết cỡ, đặt ở giữa."
+          }
+        }
+      }
+    },
+    "Type shortcut…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhấn phím tắt…"
+          }
+        }
+      }
+    },
+    "Type the short form and a space: “vn ” becomes “Việt Nam ”.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gõ chữ viết tắt rồi dấu cách: “vn ” thành “Việt Nam ”."
+          }
+        }
+      }
+    },
+    "Typing": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gõ"
+          }
+        }
+      }
+    },
+    "Typing English": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang gõ tiếng Anh"
+          }
+        }
+      }
+    },
+    "Typing Vietnamese": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang gõ tiếng Việt"
+          }
+        }
+      }
+    },
+    "Typing, window shortcuts and mouse settings stay off until you allow it in System Settings.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bộ gõ, phím tắt cửa sổ và cài đặt chuột chưa chạy cho tới khi bạn cho phép trong Cài đặt hệ thống."
+          }
+        }
+      }
+    },
+    "Unicode": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unicode"
+          }
+        }
+      }
+    },
+    "Use macOS speed": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng tốc độ của macOS"
+          }
+        }
+      }
+    },
+    "Used by the macOS input source typing method.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng cho cách gõ Input source macOS."
+          }
+        }
+      }
+    },
+    "Uses macOS settings": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng cài đặt macOS"
+          }
+        }
+      }
+    },
+    "V": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "V"
+          }
+        }
+      }
+    },
+    "VNI": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VNI"
+          }
+        }
+      }
+    },
+    "VNI-Windows": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VNI-Windows"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phiên bản"
+          }
+        }
+      }
+    },
+    "Vietnamese": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiếng Việt"
+          }
+        }
+      }
+    },
+    "Vietnamese  %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gõ tiếng Việt  %@"
+          }
+        }
+      }
+    },
+    "Vietnamese allowed": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho gõ tiếng Việt"
+          }
+        }
+      }
+    },
+    "Vietnamese typing": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gõ tiếng Việt"
+          }
+        }
+      }
+    },
+    "Vietnamese typing, window layouts and mouse settings in one menu bar app.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gõ tiếng Việt, xếp cửa sổ và chỉnh chuột trong một ứng dụng trên thanh menu."
+          }
+        }
+      }
+    },
+    "Window Layout": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xếp cửa sổ"
+          }
+        }
+      }
+    },
+    "Window shortcuts": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phím tắt cửa sổ"
+          }
+        }
+      }
+    },
+    "Windows": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cửa sổ"
+          }
+        }
+      }
+    },
+    "Words are composed in place, underlined, like the built-in Japanese input. Recommended.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chữ hiện gạch chân và được ghép ngay tại chỗ, không xoá gõ lại. Nên dùng."
+          }
+        }
+      }
+    },
+    "Words that cannot be Vietnamese go back to the keys you typed: source, test, user.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Từ không thể là tiếng Việt được trả về đúng phím đã gõ: source, test, user."
+          }
+        }
+      }
+    },
+    "^[%lld shortcut](inflect: true) on": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang bật %lld phím tắt"
+          }
+        }
+      }
+    },
+    "and %lld more": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "và %lld mục khác"
+          }
+        }
+      }
+    },
+    "macOS asks for Accessibility access once. Without it nothing below works.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS hỏi quyền Trợ năng một lần. Thiếu quyền này thì các phần dưới đều không chạy."
+          }
+        }
+      }
+    },
+    "macOS defaults": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mặc định của macOS"
+          }
+        }
+      }
+    },
+    "macOS input source": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input source macOS"
+          }
+        }
+      }
+    },
+    "⌃⇧ fires when both keys are released with nothing typed in between.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⌃⇧ chỉ chuyển khi thả cả hai phím mà không gõ phím nào khác."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

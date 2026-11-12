@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+# Compares the strings the compiler extracted in the last Debug build with App/Localizable.xcstrings:
+# every key needs a Vietnamese translation. With --write-missing, missing keys are added (untranslated, state "new").
+import glob
+import json
+import sys
+from pathlib import Path
+
+root = Path(__file__).resolve().parent.parent
+catalog_path = root / "App/Localizable.xcstrings"
+derived = sys.argv[sys.argv.index("--derived-data") + 1] if "--derived-data" in sys.argv else "build/DerivedDataNew"
+
+keys = set()
+for path in glob.glob(str(root / derived / "**/MacUtils.build/**/*.stringsdata"), recursive=True):
+    for table in json.load(open(path)).get("tables", {}).values():
+        keys.update(entry["key"] for entry in table)
+if not keys:
+    sys.exit(f"No .stringsdata under {derived}: build the MacUtils scheme (Debug) first.")
+
+catalog = json.load(open(catalog_path))
+strings = catalog["strings"]
+missing = sorted(k for k in keys if strings.get(k, {}).get("localizations", {}).get("vi", {}).get("stringUnit", {}).get("state") != "translated")
+unused = sorted(k for k in strings if k not in keys)
+
+if "--write-missing" in sys.argv:
+    for key in missing:
+        strings.setdefault(key, {})
+    json.dump(catalog, open(catalog_path, "w"), ensure_ascii=False, indent=2, sort_keys=True)
+
+for key in missing:
+    print(f"missing vi: {key!r}")
+for key in unused:
+    print(f"unused: {key!r}")
+print(f"{len(keys)} strings, {len(missing)} without Vietnamese, {len(unused)} unused")
+sys.exit(1 if missing else 0)

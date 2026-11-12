@@ -1,0 +1,377 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		29234705F0BB693C3F851454 /* VietTyping in Frameworks */ = {isa = PBXBuildFile; productRef = 7B6F31A1694096E638245344 /* VietTyping */; };
+		50FFA6C1FD705029BBD00730 /* MacUtilsCore in Frameworks */ = {isa = PBXBuildFile; productRef = 71035E714A0D287C4F58364A /* MacUtilsCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E8E717A9A54206DD1C227F28 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 71D709564671795F72840DBD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 02044CABFBCFEA4B1D2EB58A;
+			remoteInfo = MacUtils;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C3F7A0FA2BFF268E03D80558 /* MacUtils.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacUtils.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		481A2C0A3D5118A2DD902EB4 /* MacUtilsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MacUtilsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A97AF423AFBAEFCD573A833D /* MacUtils.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = MacUtils.xcconfig; path = Configs/MacUtils.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E912AF3419C6A653BBA6A0F8 /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; path = App; sourceTree = "<group>"; };
+		49F73404C2182BC45A0F5A7E /* MacUtilsTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = MacUtilsTests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		72F1F2C2B2A19C4034D3CFD5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29234705F0BB693C3F851454 /* VietTyping in Frameworks */,
+				50FFA6C1FD705029BBD00730 /* MacUtilsCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEAA73C81B33321FFF606C97 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6328C47F879C8D97C97CA351 = {
+			isa = PBXGroup;
+			children = (
+				A97AF423AFBAEFCD573A833D /* MacUtils.xcconfig */,
+				E912AF3419C6A653BBA6A0F8 /* App */,
+				49F73404C2182BC45A0F5A7E /* MacUtilsTests */,
+				1C82BDD308D012A559443128 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1C82BDD308D012A559443128 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C3F7A0FA2BFF268E03D80558 /* MacUtils.app */,
+				481A2C0A3D5118A2DD902EB4 /* MacUtilsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		02044CABFBCFEA4B1D2EB58A /* MacUtils */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4F0EFF3F81320003BCA28F32 /* Build configuration list for PBXNativeTarget "MacUtils" */;
+			buildPhases = (
+				DC63E5FE298FFE02542972D5 /* Sources */,
+				72F1F2C2B2A19C4034D3CFD5 /* Frameworks */,
+				CD19D11A8DAA669F6C3E81D3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E912AF3419C6A653BBA6A0F8 /* App */,
+			);
+			name = MacUtils;
+			packageProductDependencies = (
+				7B6F31A1694096E638245344 /* VietTyping */,
+				71035E714A0D287C4F58364A /* MacUtilsCore */,
+			);
+			productName = MacUtils;
+			productReference = C3F7A0FA2BFF268E03D80558 /* MacUtils.app */;
+			productType = "com.apple.product-type.application";
+		};
+		850BC0B6E7F53E1F70914FC8 /* MacUtilsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E686810C1E7FF5B160B5C158 /* Build configuration list for PBXNativeTarget "MacUtilsTests" */;
+			buildPhases = (
+				461AC28FAF13E2A3C3752686 /* Sources */,
+				BEAA73C81B33321FFF606C97 /* Frameworks */,
+				0DBCA0DDB4510DA09F4B7BF4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CA9E83BE876B94E394B111EF /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				49F73404C2182BC45A0F5A7E /* MacUtilsTests */,
+			);
+			name = MacUtilsTests;
+			productName = MacUtilsTests;
+			productReference = 481A2C0A3D5118A2DD902EB4 /* MacUtilsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		71D709564671795F72840DBD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					02044CABFBCFEA4B1D2EB58A = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					850BC0B6E7F53E1F70914FC8 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 02044CABFBCFEA4B1D2EB58A;
+					};
+				};
+			};
+			buildConfigurationList = 2EC271F9CB8EB9BA5BE4C677 /* Build configuration list for PBXProject "MacUtils" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				vi,
+				Base,
+			);
+			mainGroup = 6328C47F879C8D97C97CA351;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6A92300BEEFE3C6852DA9F2F /* XCLocalSwiftPackageReference "Packages/MacUtilsKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1C82BDD308D012A559443128 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				02044CABFBCFEA4B1D2EB58A /* MacUtils */,
+				850BC0B6E7F53E1F70914FC8 /* MacUtilsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CD19D11A8DAA669F6C3E81D3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0DBCA0DDB4510DA09F4B7BF4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DC63E5FE298FFE02542972D5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		461AC28FAF13E2A3C3752686 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CA9E83BE876B94E394B111EF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 02044CABFBCFEA4B1D2EB58A /* MacUtils */;
+			targetProxy = E8E717A9A54206DD1C227F28 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2BD302B0E11CFF2A491B7DFB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A97AF423AFBAEFCD573A833D /* MacUtils.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		018D262524B462EA9BA37455 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A97AF423AFBAEFCD573A833D /* MacUtils.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		BA5CD6EA987EBCF9D5F5F390 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MacUtils;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "MIT License";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = MacUtils;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+			};
+			name = Debug;
+		};
+		92A4DB2DEE7E9892E6CB1BA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MacUtils;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "MIT License";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = MacUtils;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+			};
+			name = Release;
+		};
+		C8340DB3AD88F0CEED216343 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rhodo.MacUtilsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacUtils.app/Contents/MacOS/MacUtils";
+			};
+			name = Debug;
+		};
+		264D4ABC9D1FE16386C4DBE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rhodo.MacUtilsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacUtils.app/Contents/MacOS/MacUtils";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2EC271F9CB8EB9BA5BE4C677 /* Build configuration list for PBXProject "MacUtils" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BD302B0E11CFF2A491B7DFB /* Debug */,
+				018D262524B462EA9BA37455 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4F0EFF3F81320003BCA28F32 /* Build configuration list for PBXNativeTarget "MacUtils" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA5CD6EA987EBCF9D5F5F390 /* Debug */,
+				92A4DB2DEE7E9892E6CB1BA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E686810C1E7FF5B160B5C158 /* Build configuration list for PBXNativeTarget "MacUtilsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C8340DB3AD88F0CEED216343 /* Debug */,
+				264D4ABC9D1FE16386C4DBE5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		6A92300BEEFE3C6852DA9F2F /* XCLocalSwiftPackageReference "Packages/MacUtilsKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/MacUtilsKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7B6F31A1694096E638245344 /* VietTyping */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = VietTyping;
+		};
+		71035E714A0D287C4F58364A /* MacUtilsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MacUtilsCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 71D709564671795F72840DBD /* Project object */;
+}

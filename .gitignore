@@ -39,3 +39,7 @@ node_modules
 # Local VS Code settings
 .vscode/
 *.code-workspace
+
+## Swift packages
+.build/
+.swiftpm/
