@@ -144,6 +144,10 @@ Owner duyệt plan bằng câu trả lời trên (2026-11-12).
 - Lỗi gõ chữ có dấu trong Claude Code ở chế độ Bắt phím: Claude Code xử lý kém cặp backspace + ký tự thay thế mà mọi
   bộ gõ kiểu này gửi (có nhiều issue về Unikey / OpenKey / EVKey); chế độ Input source không gửi backspace nên tránh được.
 
+- Owner 2026-11-12, sau khi thêm input source: "thôi giúp tôi tắt cụ nó đi cho rồi, cái này làm cùi quá". Đã chọn ABC, gỡ
+  `MacUtilsVietnamese.app` khỏi `~/Library/Input Methods` (cất trong scratchpad), đặt cách gõ về Bắt phím; phần Tiếng
+  Việt của MacUtils đang tắt (owner tự tắt), gõ tiếng Việt bằng GoTiengViet. MacUtils vẫn chạy phím tắt cửa sổ.
+
 ## So khớp với Mkey (task-003i)
 
 Đáp án: engine OpenKey trong Mkey (`mantrandev/Mkey` commit `5df97d5`, GPL-3.0) build thành công cụ chạy trên máy ở
