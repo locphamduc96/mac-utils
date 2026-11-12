@@ -67,6 +67,8 @@ public final class VietTypingEngine {
     private var showsRaw = false
     /// ESC asked for the typed keys: keep them even if the word becomes Vietnamese again.
     private var keepsRaw = false
+    /// English restore is off and the word stopped being Vietnamese: what is on screen, keys appended as typed.
+    private var frozenText: String?
 
     /// Common English words that are also valid Vietnamese syllables in Telex but rare as Vietnamese
     /// words; restored when the word ends. Words like "mix" (mĩ) or "sex" (sẽ) are left Vietnamese.
@@ -89,6 +91,7 @@ public final class VietTypingEngine {
         displayed = ""
         showsRaw = false
         keepsRaw = false
+        frozenText = nil
     }
 
     public func process(_ key: VietKey) -> VietAction {
@@ -129,7 +132,10 @@ public final class VietTypingEngine {
     private func typeLetter(_ character: Character) -> VietAction {
         let old = displayed
         typed.append(character)
-        if showsRaw {
+        if let frozen = frozenText {
+            raw.append(character)
+            frozenText = frozen + String(character)
+        } else if showsRaw {
             raw.append(character)
         } else {
             word.type(character, method: settings.method)
@@ -139,11 +145,19 @@ public final class VietTypingEngine {
             } else {
                 raw.append(character)
             }
-            if settings.restoreEnglish, word.validity == .invalid {
-                showsRaw = true
+            if word.validity == .invalid {
+                if settings.restoreEnglish {
+                    showsRaw = true
+                } else {
+                    // Stop rewriting: "transform" stays "trànorm" instead of reshuffling marks on every key. A word
+                    // whose only change was a leading w → ư goes back to the w, as OpenKey does ("we", "wl").
+                    let rawBefore = String(raw.dropLast())
+                    let leadingW = old.first == "ư" ? "w" + old.dropFirst() : old.first == "Ư" ? "W" + old.dropFirst() : nil
+                    frozenText = (leadingW == rawBefore ? rawBefore : old) + String(character)
+                }
             }
         }
-        displayed = showsRaw ? raw : word.rendered(modernStyle: settings.modernStyle)
+        displayed = frozenText ?? (showsRaw ? raw : word.rendered(modernStyle: settings.modernStyle))
         return action(from: old, to: displayed, typed: String(character))
     }
 
@@ -210,6 +224,7 @@ public final class VietTypingEngine {
         let removed = characters.removeLast()
         let removedLength = settings.codeTable.encode(String(removed)).unicodeScalars.count
         displayed = String(characters)
+        frozenText = nil
         if let rebuilt = VietWord(displayed: displayed), !displayed.isEmpty {
             word = rebuilt
             raw = rebuilt.keys(method: settings.method)
@@ -245,6 +260,7 @@ public final class VietTypingEngine {
         let old = displayed
         showsRaw = true
         keepsRaw = true
+        frozenText = nil
         raw = typed
         displayed = typed
         return .replace(edit(from: old, to: typed), deliverKey: false)

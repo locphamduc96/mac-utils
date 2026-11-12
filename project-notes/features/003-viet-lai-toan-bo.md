@@ -87,6 +87,7 @@ màn hình kế / trước, trả kích thước cũ. Mỗi mục có phím tắ
 | task-003d | Cuộn: đảo chiều, tốc độ, gia tốc, cuộn mượt | unit test engine + cuộn thật chuột / trackpad | 2 | Not Started |
 | task-003e | Nút 4 / 5 Back / Forward; bộ bố cục cửa sổ đầy đủ, bật / tắt từng mục, đổi phím, trả kích thước cũ | unit test bố cục + bộ ghi phím; thử thật | 2 | Not Started |
 | task-003f | UI thật đủ các trang theo design đã duyệt, Việt + Anh | ảnh `UISnapshotTests` mới cả hai ngôn ngữ | 2 | Not Started |
+| task-003i | So khớp bộ gõ với Mkey / OpenKey (owner 2026-11-12: "nó phải gõ tiếng việt tốt… nếu bản của mình y hệt mkey hoặc openkey rồi thì có thể bỏ qua"); sửa chỗ mình sai | ≥ 98% chuỗi tiếng Việt khớp, mọi chỗ lệch còn lại có lý do | 1 | Done — 98,89% khớp, phần lệch đều do mình đúng hơn hoặc theo yêu cầu owner |
 | task-003g | Gỡ LinearMouse: code, `Modules/`, bản dịch, thư viện, `Documentation/`, workflow CI, script npm; viết lại README, CLAUDE.md, ThirdPartyNotices; bỏ remote `upstream`, tag `linearmouse-fork-final` ở commit cuối của fork | build sạch, `grep -ri linearmouse` chỉ còn ghi chú lịch sử | 0,5 | Not Started |
 | task-003h | Cài Release, smoke, Codex review, ghi kết quả | review clean, owner nghiệm thu | 0,5 | Not Started |
 
@@ -128,6 +129,33 @@ Owner duyệt plan bằng câu trả lời trên (2026-11-12).
 - Design: `DesignRenderer` (chỉ bản Debug, `-renderDesign <dir>`) chụp cửa sổ thật qua window server với dữ liệu mẫu.
   Ảnh: `project-notes/06-reports/assets/2026-11-12-ui-moi/` (44 ảnh, không commit). Trang duyệt SvelteKit:
   `project-notes/06-reports/ui-review/`, deploy Vercel (build trên máy rồi `vercel deploy --prebuilt --prod`).
+
+## So khớp với Mkey (task-003i)
+
+Đáp án: engine OpenKey trong Mkey (`mantrandev/Mkey` commit `5df97d5`, GPL-3.0) build thành công cụ chạy trên máy ở
+`~/agent-tasks/mac-utils/task-003/mkey-parity/` (không vào repo, không vào app); áp kết quả của engine như `MKey.mm`.
+Phía MacUtils: `VietParityTests` (sinh chuỗi phím, đọc đáp án, báo cáo). Chạy lại: `~/agent-tasks/mac-utils/task-003/mkey-parity/run.sh <tên>`.
+
+Chuỗi thử: mọi âm tiết hợp lệ × 6 thanh × nhiều thứ tự phím, viết hoa chữ đầu, viết hoa hết, xoá chữ cuối rồi gõ lại,
+21 câu thường ngày; Telex + VNI; hai bộ cài đặt (mặc định Mkey: dấu kiểu mới, không trả tiếng Anh; cài đặt của owner:
+dấu kiểu cũ, trả tiếng Anh). Thêm 405 từ tiếng Anh / lập trình và 20.000 chuỗi ngẫu nhiên (Telex).
+
+| Số | Đích | Đo | Nguồn |
+| --- | --- | --- | --- |
+| Chuỗi tiếng Việt khớp Mkey | ≥ 98% | 411.809 / 416.420 = 98,89% (vòng đầu 91,6% trên toàn bộ) | `report-r4.md` |
+| Lệch: uơ cuối từ | mình đúng | 1.972 — "thuở, huơ" (Mkey ra "thưở, hươ"); gõ tiếp vẫn thành "ươ" (người) | |
+| Lệch: dấu vần oao | mình đúng | 1.120 — "ngoáo" (Mkey "ngoaó") | |
+| Lệch: uych | mình đúng | 860 — "huých, khuỵch" (Mkey không nhận) | |
+| Lệch: d gõ sau thành đ | theo owner | 594 — `doidor` → "đổi" (Mkey chỉ nhận `dd` liền) | yêu cầu task-002 |
+| Lệch khác | 0 chỗ mình sai | 46 từ tiếng Anh giữ nguyên + 19 `thuouw` → "thươu" (Mkey "thuơu") | |
+| 25 từ thường gặp gõ nhiều cách (rượu, người, được, VIỆT NAM…) | 100% | 25 / 25 | |
+
+Sửa engine sau so khớp:
+- Siết vần như Mkey: "y" không có âm cuối (tým, týnh, tých → giữ phím), "uy" chỉ đi với nh / ch / t / p, không có "ưp",
+  "qu" + u, "gi" + i. Bộ âm tiết hợp lệ còn 85.861 chuỗi (bớt 6.321 vần không có thật).
+- Tắt "Giữ từ tiếng Anh": từ hết hợp lệ thì phím sau gõ nguyên văn thay vì đảo dấu ("window" trước ra "uindow");
+  chữ w đầu từ trả về "w" như OpenKey ("we", "wl").
+- Test chặn tái phát: `testOnlyRealRhymesTakeMarks`, thêm ca trong `testEnglishRestoreCanBeTurnedOff`.
 
 ## Rủi ro
 

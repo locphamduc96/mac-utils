@@ -185,6 +185,20 @@ final class VietTypingEngineTests: XCTestCase {
         var settings = VietTypingSettings()
         settings.restoreEnglish = false
         XCTAssertEqual(VietTypingTestSupport.type("user ", settings: settings), "ủe ")
+        // Once the word cannot be Vietnamese the rest is typed as is (found against Mkey: "uindow").
+        XCTAssertEqual(VietTypingTestSupport.type("window ", settings: settings), "window ")
+        XCTAssertEqual(VietTypingTestSupport.type("we wl ", settings: settings), "we wl ")
+        XCTAssertEqual(VietTypingTestSupport.type("wf ", settings: settings), "ừ ")
+        XCTAssertEqual(VietTypingTestSupport.type("transform ", settings: settings), "trànorm ")
+    }
+
+    /// Rhymes that do not exist in Vietnamese stay as typed, as in Mkey / OpenKey; real uy rhymes still work.
+    func testOnlyRealRhymesTakeMarks() {
+        assertTyping(["tyms ", "tynhs ", "tychs ", "typs ", "tupw ", "quuns ", "giins "].map { ($0, $0) })
+        assertTyping([
+            ("huychs ", "huých "), ("huynhf ", "huỳnh "), ("huyts ", "huýt "), ("tuyps ", "tuýp "), ("kyf ", "kỳ "),
+            ("gifn ", "gìn "), ("thuowr ", "thuở ")
+        ])
     }
 
     // MARK: - VNI and Simple Telex

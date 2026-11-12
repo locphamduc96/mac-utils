@@ -68,10 +68,11 @@ enum VietSyllable {
         let allowsFinal: Bool
     }
 
-    private static let openNuclei = ["a", "e", "ê", "i", "o", "ô", "ơ", "u", "ư", "y", "oa", "oe", "uê", "uy"]
+    private static let openNuclei = ["a", "e", "ê", "i", "o", "ô", "ơ", "u", "ư", "oa", "oe", "uê", "uy"]
     private static let closedNuclei = ["ă", "â", "iê", "yê", "uâ", "uô", "ươ", "oă", "uyê", "oo"]
     private static let finalLessNuclei = [
-        "ai", "ao", "au", "ay", "âu", "ây", "eo", "êu", "ia", "iu", "oi", "ôi", "ơi", "ua", "ui", "ưa", "ưi",
+        // "y" alone never takes a final: tím, tính, tích are written with i.
+        "y", "ai", "ao", "au", "ay", "âu", "ây", "eo", "êu", "ia", "iu", "oi", "ôi", "ơi", "ua", "ui", "ưa", "ưi",
         "ưu", "uơ", "iêu", "yêu", "oai", "oao", "oay", "oeo", "uây", "uôi", "uya", "uyu", "ươi", "ươu"
     ]
 
@@ -199,6 +200,12 @@ enum VietSyllable {
             return firstVowel.base != "e"
         case "gh", "ngh":
             return firstVowel.base == "e" || firstVowel.base == "i"
+        case "qu":
+            // The u belongs to the initial: "quún" is not a word.
+            return firstVowel.base != "u"
+        case "gi":
+            // "gìn" is g + in; "gi" + "in" would double the i.
+            return firstVowel.base != "i"
         case "ng":
             return firstVowel.base != "e" && firstVowel.base != "i"
         default:
@@ -211,9 +218,17 @@ enum VietSyllable {
         if nucleus == "oo" {
             return final == "ng" || final == "c"
         }
+        // uy takes only nh, ch, t, p: huỳnh, huých, huýt, tuýp.
+        if nucleus == "uy" {
+            return ["nh", "ch", "t", "p"].contains(final)
+        }
+        // ư never ends in p.
+        if nucleus == "ư", final == "p" {
+            return false
+        }
         switch final {
         case "ch", "nh":
-            return ["a", "ê", "i", "y", "oa", "uê", "uy"].contains(nucleus)
+            return ["a", "ê", "i", "oa", "uê", "uy"].contains(nucleus)
         case "c", "ng":
             // "giếng": the i of "iê" is merged into the initial "gi".
             if initial == "gi", nucleus == "ê" {
