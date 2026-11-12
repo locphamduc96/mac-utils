@@ -461,12 +461,12 @@
         }
       }
     },
-    "In Keyboard settings, open Input Sources → Edit…, press +, choose Vietnamese → MacUtils Tiếng Việt and press Add. MacUtils switches to it by itself.": {
+    "In System Settings → Keyboard, under Text Input → Input Sources press Edit…, then +, choose Vietnamese → MacUtils Tiếng Việt and press Add. MacUtils switches to it by itself.": {
       "localizations": {
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trong Cài đặt Bàn phím, mở Nguồn nhập → Sửa…, bấm +, chọn Tiếng Việt → MacUtils Tiếng Việt rồi bấm Thêm. MacUtils sẽ tự chuyển sang."
+            "value": "Trong System Settings → Keyboard, ở mục Text Input → Input Sources bấm Edit…, bấm +, chọn Vietnamese → MacUtils Tiếng Việt rồi bấm Add (macOS hiện tên mục theo ngôn ngữ hệ thống). MacUtils sẽ tự chuyển sang."
           }
         }
       }
@@ -766,7 +766,7 @@
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chưa thêm vào Nguồn nhập"
+            "value": "Chưa thêm vào Input Sources"
           }
         }
       }
@@ -796,7 +796,7 @@
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mở Cài đặt Bàn phím"
+            "value": "Mở System Settings → Keyboard"
           }
         }
       }

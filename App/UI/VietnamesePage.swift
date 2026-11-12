@@ -108,7 +108,7 @@ private struct InputSourceMissingRow: View {
                 Image(systemName: "exclamationmark.triangle.fill")
             }
             .foregroundStyle(.orange)
-            Text("In Keyboard settings, open Input Sources → Edit…, press +, choose Vietnamese → MacUtils Tiếng Việt and press Add. MacUtils switches to it by itself.")
+            Text("In System Settings → Keyboard, under Text Input → Input Sources press Edit…, then +, choose Vietnamese → MacUtils Tiếng Việt and press Add. MacUtils switches to it by itself.")
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
             Button {
