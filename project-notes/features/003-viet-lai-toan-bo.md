@@ -1,6 +1,6 @@
 # task-003 — Viết lại toàn bộ MacUtils, bỏ nền LinearMouse
 
-**Status:** In Progress · **Date:** 2026-11-12 · **Nguồn:** chat với owner
+**Status:** Abandoned — owner 2026-11-29 dừng repo này, viết app mới ở `mac-utils-remake` (spec-001 trong `workspace-mac-utils/project-notes/03-specs/`) (trước đó: In Progress) · **Date:** 2026-11-12 · **Nguồn:** chat với owner
 
 Owner (2026-11-12): "tôi muốn bạn viết lại UI toàn app, và các app cũng tìm hiểu cơ chế và viết lại hết thay vì dựa dẫm
 vào code cũ".
